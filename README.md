@@ -1,16 +1,13 @@
-## Hi there 👋
+# Alba Cárdenas
 
-<!--
-**a1b4/A1b4** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer based in Barcelona. For 13 years I have designed and built products, the platform under them, including the infrastructure, the tests and observability around them. Python, Ruby and Javascript (and TypeScript).
 
-Here are some ideas to get you started:
+Right now I work on healthcare AI: a recommender, and a symptom assistant that routes people to urgent care when the answer is not safe. Before that I led teams and built products in healthcare, payments and other sectors, including a benefits wallet.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I work remotely as an independent contractor with companies outside Spain, in English or Spanish. I want the person using the product to matter, in healthcare and in other services people rely on.
+
+Open to remote contract work.
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/alba-cardenas-andrade) · albacardenas.andrade@gmail.com
