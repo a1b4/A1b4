@@ -1,25 +1,12 @@
-# Alba Cárdenas
+# Hi, I'm Alba 👋
 
-Software engineer based in Barcelona. For 13 years I have designed and built products, the platform under them, including the infrastructure, the tests and observability around them. Python, Ruby and Javascript (and TypeScript).
+<img src="banner.png" alt="Alba Cárdenas, software engineer" width="100%">
 
-## Now
+I'm a software engineer based in Barcelona. For 13 years I have designed and built products, the platform under them, including the infrastructure, the tests and observability around them. Python, Ruby and Javascript (and TypeScript).
 
-Healthcare AI:
+Right now I work on healthcare AI: a recommender, and a symptom assistant that routes people to urgent care when the answer is not safe. Before that I led teams and built products in healthcare, payments and other sectors, including a benefits wallet. I work remotely as an independent contractor with companies outside Spain, in English or Spanish, and I am open to remote contract work. I want the person using the product to matter, in healthcare and in other services people rely on.
 
-- A recommender
-- A symptom assistant that routes people to urgent care when the answer is not safe
+## Find me around the web 🌐
 
-## Selected work
-
-Before this I led teams and built products in healthcare, payments and other sectors, including a benefits wallet.
-
-## How I work
-
-- Independent contractor with companies outside Spain
-- Remote, in English or Spanish
-- Open to remote contract work
-- I want the person using the product to matter, in healthcare and in other services people rely on
-
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/alba-cardenas-andrade) · albacardenas.andrade@gmail.com
+- [LinkedIn](https://www.linkedin.com/in/alba-cardenas-andrade)
+- albacardenas.andrade@gmail.com
